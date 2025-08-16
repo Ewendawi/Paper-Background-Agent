@@ -1,0 +1,32 @@
+# VCS
+.git/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+
+.adk
+
+data/
+grobid_output/
+
+# Environment variables
+.env
+.env.local

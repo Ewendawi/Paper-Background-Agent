@@ -1,0 +1,26 @@
+services:
+  grobid:
+    image: lfoppiano/grobid:0.8.1
+    container_name: paper-bg-grobid
+
+  paper-bg:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: paper-bg-app
+    ports:
+      - "8071:8071"  # MCP server
+      - "8072:8072"  # A2A server
+      - "8087:8080"  # ADK web UI
+    environment:
+      - GROBID_BASE_URL=http://grobid:8070
+      - PYTHONUNBUFFERED=1
+      - ADK_FORCE_LOCAL_STORAGE=1
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
+    depends_on:
+      grobid:
+        condition: service_started

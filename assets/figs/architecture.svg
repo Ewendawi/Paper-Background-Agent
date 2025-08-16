@@ -1,0 +1,224 @@
+<svg width="757pt" height="746pt" viewBox="0.00 0.00 757.00 746.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 742)">
+<polygon fill="#333537" stroke="none" points="-4,4 -4,-742 753,-742 753,4 -4,4"></polygon>
+<!-- paper_analysis_orchestrator -->
+<g id="node1" class="node">
+<title>paper_analysis_orchestrator</title>
+<ellipse fill="#0f5223" stroke="#0f5223" cx="131.44" cy="-207" rx="131.44" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="131.44" y="-202.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 paper_analysis_orchestrator</text>
+</g>
+<!-- paper_discovery_agent -->
+<g id="node2" class="node">
+<title>paper_discovery_agent</title>
+<ellipse fill="none" stroke="#cccccc" cx="412.61" cy="-531" rx="112.67" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="412.61" y="-526.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 paper_discovery_agent</text>
+</g>
+<!-- paper_analysis_orchestrator&#45;&gt;paper_discovery_agent -->
+<g id="edge8" class="edge">
+<title>paper_analysis_orchestrator-&gt;paper_discovery_agent</title>
+<path fill="none" stroke="#cccccc" d="M148.25,-225.35C197.38,-282.38 347.07,-456.1 395.97,-512.85"></path>
+</g>
+<!-- paper_extraction_agent -->
+<g id="node10" class="node">
+<title>paper_extraction_agent</title>
+<ellipse fill="none" stroke="#cccccc" cx="412.61" cy="-234" rx="113.73" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="412.61" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 paper_extraction_agent</text>
+</g>
+<!-- paper_analysis_orchestrator&#45;&gt;paper_extraction_agent -->
+<g id="edge14" class="edge">
+<title>paper_analysis_orchestrator-&gt;paper_extraction_agent</title>
+<path fill="none" stroke="#cccccc" d="M239.97,-217.4C264.55,-219.78 290.52,-222.29 314.63,-224.62"></path>
+</g>
+<!-- paper_analysis_agent -->
+<g id="node16" class="node">
+<title>paper_analysis_agent</title>
+<ellipse fill="none" stroke="#cccccc" cx="412.61" cy="-180" rx="106.23" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="412.61" y="-175.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 paper_analysis_agent</text>
+</g>
+<!-- paper_analysis_orchestrator&#45;&gt;paper_analysis_agent -->
+<g id="edge19" class="edge">
+<title>paper_analysis_orchestrator-&gt;paper_analysis_agent</title>
+<path fill="none" stroke="#cccccc" d="M239.97,-196.6C266.24,-194.06 294.1,-191.36 319.57,-188.9"></path>
+</g>
+<!-- paper_reference_agent -->
+<g id="node18" class="node">
+<title>paper_reference_agent</title>
+<ellipse fill="none" stroke="#cccccc" cx="412.61" cy="-72" rx="111.03" ry="18"></ellipse>
+<text xml:space="preserve" text-anchor="middle" x="412.61" y="-67.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🤖 paper_reference_agent</text>
+</g>
+<!-- paper_analysis_orchestrator&#45;&gt;paper_reference_agent -->
+<g id="edge21" class="edge">
+<title>paper_analysis_orchestrator-&gt;paper_reference_agent</title>
+<path fill="none" stroke="#cccccc" d="M168.93,-189.35C222.58,-163.41 322.14,-115.26 375.54,-89.44"></path>
+</g>
+<!-- import_paper_tool -->
+<g id="node3" class="node">
+<title>import_paper_tool</title>
+<path fill="none" stroke="#cccccc" d="M712.52,-738C712.52,-738 598.82,-738 598.82,-738 592.82,-738 586.82,-732 586.82,-726 586.82,-726 586.82,-714 586.82,-714 586.82,-708 592.82,-702 598.82,-702 598.82,-702 712.52,-702 712.52,-702 718.52,-702 724.52,-708 724.52,-714 724.52,-714 724.52,-726 724.52,-726 724.52,-732 718.52,-738 712.52,-738"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-715.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 import_paper_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;import_paper_tool -->
+<g id="edge1" class="edge">
+<title>paper_discovery_agent-&gt;import_paper_tool</title>
+<path fill="none" stroke="#cccccc" d="M425.35,-549.32C447.82,-582.89 500.24,-654.39 562.34,-693 569.85,-697.67 578.22,-701.57 586.75,-704.81"></path>
+</g>
+<!-- import_url_tool -->
+<g id="node4" class="node">
+<title>import_url_tool</title>
+<path fill="none" stroke="#cccccc" d="M704.75,-684C704.75,-684 606.59,-684 606.59,-684 600.59,-684 594.59,-678 594.59,-672 594.59,-672 594.59,-660 594.59,-660 594.59,-654 600.59,-648 606.59,-648 606.59,-648 704.75,-648 704.75,-648 710.75,-648 716.75,-654 716.75,-660 716.75,-660 716.75,-672 716.75,-672 716.75,-678 710.75,-684 704.75,-684"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-661.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 import_url_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;import_url_tool -->
+<g id="edge2" class="edge">
+<title>paper_discovery_agent-&gt;import_url_tool</title>
+<path fill="none" stroke="#cccccc" d="M433.33,-548.8C460.53,-572.49 511.92,-614.25 562.34,-639 572.38,-643.93 583.49,-648.13 594.42,-651.64"></path>
+</g>
+<!-- import_artifact_tool -->
+<g id="node5" class="node">
+<title>import_artifact_tool</title>
+<path fill="none" stroke="#cccccc" d="M716.79,-630C716.79,-630 594.54,-630 594.54,-630 588.54,-630 582.54,-624 582.54,-618 582.54,-618 582.54,-606 582.54,-606 582.54,-600 588.54,-594 594.54,-594 594.54,-594 716.79,-594 716.79,-594 722.79,-594 728.79,-600 728.79,-606 728.79,-606 728.79,-618 728.79,-618 728.79,-624 722.79,-630 716.79,-630"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-607.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 import_artifact_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;import_artifact_tool -->
+<g id="edge3" class="edge">
+<title>paper_discovery_agent-&gt;import_artifact_tool</title>
+<path fill="none" stroke="#cccccc" d="M457.93,-547.93C487.37,-558.97 526.96,-573.42 562.34,-585 571.22,-587.91 580.64,-590.84 589.93,-593.64"></path>
+</g>
+<!-- search_online_tool -->
+<g id="node6" class="node">
+<title>search_online_tool</title>
+<path fill="none" stroke="#cccccc" d="M713.68,-576C713.68,-576 597.65,-576 597.65,-576 591.65,-576 585.65,-570 585.65,-564 585.65,-564 585.65,-552 585.65,-552 585.65,-546 591.65,-540 597.65,-540 597.65,-540 713.68,-540 713.68,-540 719.68,-540 725.68,-546 725.68,-552 725.68,-552 725.68,-564 725.68,-564 725.68,-570 719.68,-576 713.68,-576"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-553.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 search_online_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;search_online_tool -->
+<g id="edge4" class="edge">
+<title>paper_discovery_agent-&gt;search_online_tool</title>
+<path fill="none" stroke="#cccccc" d="M506.12,-541.36C532.41,-544.31 560.58,-547.46 585.24,-550.22"></path>
+</g>
+<!-- smart_search_tool -->
+<g id="node7" class="node">
+<title>smart_search_tool</title>
+<path fill="none" stroke="#cccccc" d="M711.73,-522C711.73,-522 599.6,-522 599.6,-522 593.6,-522 587.6,-516 587.6,-510 587.6,-510 587.6,-498 587.6,-498 587.6,-492 593.6,-486 599.6,-486 599.6,-486 711.73,-486 711.73,-486 717.73,-486 723.73,-492 723.73,-498 723.73,-498 723.73,-510 723.73,-510 723.73,-516 717.73,-522 711.73,-522"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-499.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 smart_search_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;smart_search_tool -->
+<g id="edge5" class="edge">
+<title>paper_discovery_agent-&gt;smart_search_tool</title>
+<path fill="none" stroke="#cccccc" d="M506.12,-520.64C533.07,-517.62 562,-514.38 587.11,-511.57"></path>
+</g>
+<!-- list_library_tool -->
+<g id="node8" class="node">
+<title>list_library_tool</title>
+<path fill="none" stroke="#cccccc" d="M705.52,-468C705.52,-468 605.81,-468 605.81,-468 599.81,-468 593.81,-462 593.81,-456 593.81,-456 593.81,-444 593.81,-444 593.81,-438 599.81,-432 605.81,-432 605.81,-432 705.52,-432 705.52,-432 711.52,-432 717.52,-438 717.52,-444 717.52,-444 717.52,-456 717.52,-456 717.52,-462 711.52,-468 705.52,-468"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-445.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 list_library_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;list_library_tool -->
+<g id="edge6" class="edge">
+<title>paper_discovery_agent-&gt;list_library_tool</title>
+<path fill="none" stroke="#cccccc" d="M457.93,-514.07C487.37,-503.03 526.96,-488.58 562.34,-477 572.34,-473.73 583.01,-470.43 593.41,-467.32"></path>
+</g>
+<!-- search_local_tool -->
+<g id="node9" class="node">
+<title>search_local_tool</title>
+<path fill="none" stroke="#cccccc" d="M709.79,-414C709.79,-414 601.55,-414 601.55,-414 595.55,-414 589.55,-408 589.55,-402 589.55,-402 589.55,-390 589.55,-390 589.55,-384 595.55,-378 601.55,-378 601.55,-378 709.79,-378 709.79,-378 715.79,-378 721.79,-384 721.79,-390 721.79,-390 721.79,-402 721.79,-402 721.79,-408 715.79,-414 709.79,-414"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-391.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 search_local_tool</text>
+</g>
+<!-- paper_discovery_agent&#45;&gt;search_local_tool -->
+<g id="edge7" class="edge">
+<title>paper_discovery_agent-&gt;search_local_tool</title>
+<path fill="none" stroke="#cccccc" d="M433.33,-513.2C460.53,-489.51 511.92,-447.75 562.34,-423 570.88,-418.81 580.2,-415.14 589.52,-411.98"></path>
+</g>
+<!-- extract_paper_content_tool -->
+<g id="node11" class="node">
+<title>extract_paper_content_tool</title>
+<path fill="none" stroke="#cccccc" d="M737,-360C737,-360 574.34,-360 574.34,-360 568.34,-360 562.34,-354 562.34,-348 562.34,-348 562.34,-336 562.34,-336 562.34,-330 568.34,-324 574.34,-324 574.34,-324 737,-324 737,-324 743,-324 749,-330 749,-336 749,-336 749,-348 749,-348 749,-354 743,-360 737,-360"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-337.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 extract_paper_content_tool</text>
+</g>
+<!-- paper_extraction_agent&#45;&gt;extract_paper_content_tool -->
+<g id="edge9" class="edge">
+<title>paper_extraction_agent-&gt;extract_paper_content_tool</title>
+<path fill="none" stroke="#cccccc" d="M441.77,-251.72C471.04,-269.55 518.58,-296.93 562.34,-315 569.75,-318.06 577.62,-320.92 585.53,-323.55"></path>
+</g>
+<!-- get_paper_metadata_tool -->
+<g id="node12" class="node">
+<title>get_paper_metadata_tool</title>
+<path fill="none" stroke="#cccccc" d="M731.16,-306C731.16,-306 580.17,-306 580.17,-306 574.17,-306 568.17,-300 568.17,-294 568.17,-294 568.17,-282 568.17,-282 568.17,-276 574.17,-270 580.17,-270 580.17,-270 731.16,-270 731.16,-270 737.16,-270 743.16,-276 743.16,-282 743.16,-282 743.16,-294 743.16,-294 743.16,-300 737.16,-306 731.16,-306"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-283.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 get_paper_metadata_tool</text>
+</g>
+<!-- paper_extraction_agent&#45;&gt;get_paper_metadata_tool -->
+<g id="edge10" class="edge">
+<title>paper_extraction_agent-&gt;get_paper_metadata_tool</title>
+<path fill="none" stroke="#cccccc" d="M480.11,-248.9C508.68,-255.3 542.36,-262.84 572.47,-269.59"></path>
+</g>
+<!-- list_directory_tool -->
+<g id="node13" class="node">
+<title>list_directory_tool</title>
+<path fill="none" stroke="#cccccc" d="M712.13,-252C712.13,-252 599.2,-252 599.2,-252 593.2,-252 587.2,-246 587.2,-240 587.2,-240 587.2,-228 587.2,-228 587.2,-222 593.2,-216 599.2,-216 599.2,-216 712.13,-216 712.13,-216 718.13,-216 724.13,-222 724.13,-228 724.13,-228 724.13,-240 724.13,-240 724.13,-246 718.13,-252 712.13,-252"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 list_directory_tool</text>
+</g>
+<!-- paper_extraction_agent&#45;&gt;list_directory_tool -->
+<g id="edge11" class="edge">
+<title>paper_extraction_agent-&gt;list_directory_tool</title>
+<path fill="none" stroke="#cccccc" d="M526.72,-234C547.28,-234 568.11,-234 586.84,-234"></path>
+</g>
+<!-- search_directory_tool -->
+<g id="node14" class="node">
+<title>search_directory_tool</title>
+<path fill="none" stroke="#cccccc" d="M721.45,-198C721.45,-198 589.88,-198 589.88,-198 583.88,-198 577.88,-192 577.88,-186 577.88,-186 577.88,-174 577.88,-174 577.88,-168 583.88,-162 589.88,-162 589.88,-162 721.45,-162 721.45,-162 727.45,-162 733.45,-168 733.45,-174 733.45,-174 733.45,-186 733.45,-186 733.45,-192 727.45,-198 721.45,-198"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-175.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 search_directory_tool</text>
+</g>
+<!-- paper_extraction_agent&#45;&gt;search_directory_tool -->
+<g id="edge12" class="edge">
+<title>paper_extraction_agent-&gt;search_directory_tool</title>
+<path fill="none" stroke="#cccccc" d="M480.11,-219.1C510.36,-212.33 546.32,-204.27 577.72,-197.24"></path>
+</g>
+<!-- read_file_tool -->
+<g id="node15" class="node">
+<title>read_file_tool</title>
+<path fill="none" stroke="#cccccc" d="M699.68,-144C699.68,-144 611.65,-144 611.65,-144 605.65,-144 599.65,-138 599.65,-132 599.65,-132 599.65,-120 599.65,-120 599.65,-114 605.65,-108 611.65,-108 611.65,-108 699.68,-108 699.68,-108 705.68,-108 711.68,-114 711.68,-120 711.68,-120 711.68,-132 711.68,-132 711.68,-138 705.68,-144 699.68,-144"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-121.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 read_file_tool</text>
+</g>
+<!-- paper_extraction_agent&#45;&gt;read_file_tool -->
+<g id="edge13" class="edge">
+<title>paper_extraction_agent-&gt;read_file_tool</title>
+<path fill="none" stroke="#cccccc" d="M497.05,-221.61C507.44,-217.92 517.5,-213.16 526.34,-207 550,-190.5 539.09,-170.08 562.34,-153 573.24,-144.99 586.48,-139.35 599.5,-135.37"></path>
+</g>
+<!-- paper_analysis_agent&#45;&gt;list_directory_tool -->
+<g id="edge17" class="edge">
+<title>paper_analysis_agent-&gt;list_directory_tool</title>
+<path fill="none" stroke="#cccccc" d="M478.52,-194.54C512.13,-202.07 553.13,-211.25 587.11,-218.87"></path>
+</g>
+<!-- paper_analysis_agent&#45;&gt;search_directory_tool -->
+<g id="edge18" class="edge">
+<title>paper_analysis_agent-&gt;search_directory_tool</title>
+<path fill="none" stroke="#cccccc" d="M519.34,-180C538.95,-180 559.08,-180 577.64,-180"></path>
+</g>
+<!-- paper_analysis_agent&#45;&gt;read_file_tool -->
+<g id="edge16" class="edge">
+<title>paper_analysis_agent-&gt;read_file_tool</title>
+<path fill="none" stroke="#cccccc" d="M478.52,-165.46C516.31,-156.99 563.45,-146.43 599.45,-138.37"></path>
+</g>
+<!-- save_analysis_tool -->
+<g id="node17" class="node">
+<title>save_analysis_tool</title>
+<path fill="none" stroke="#cccccc" d="M713.3,-90C713.3,-90 598.04,-90 598.04,-90 592.04,-90 586.04,-84 586.04,-78 586.04,-78 586.04,-66 586.04,-66 586.04,-60 592.04,-54 598.04,-54 598.04,-54 713.3,-54 713.3,-54 719.3,-54 725.3,-60 725.3,-66 725.3,-66 725.3,-78 725.3,-78 725.3,-84 719.3,-90 713.3,-90"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-67.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 save_analysis_tool</text>
+</g>
+<!-- paper_analysis_agent&#45;&gt;save_analysis_tool -->
+<g id="edge15" class="edge">
+<title>paper_analysis_agent-&gt;save_analysis_tool</title>
+<path fill="none" stroke="#cccccc" d="M441.77,-162.28C471.04,-144.45 518.58,-117.07 562.34,-99 569.9,-95.88 577.95,-92.96 586.03,-90.28"></path>
+</g>
+<!-- import_references_tool -->
+<g id="node19" class="node">
+<title>import_references_tool</title>
+<path fill="none" stroke="#cccccc" d="M725.72,-36C725.72,-36 585.61,-36 585.61,-36 579.61,-36 573.61,-30 573.61,-24 573.61,-24 573.61,-12 573.61,-12 573.61,-6 579.61,0 585.61,0 585.61,0 725.72,0 725.72,0 731.72,0 737.72,-6 737.72,-12 737.72,-12 737.72,-24 737.72,-24 737.72,-30 731.72,-36 725.72,-36"></path>
+<text xml:space="preserve" text-anchor="middle" x="655.67" y="-13.8" font-family="Times,serif" font-size="14.00" fill="#cccccc">🔧 import_references_tool</text>
+</g>
+<!-- paper_reference_agent&#45;&gt;import_references_tool -->
+<g id="edge20" class="edge">
+<title>paper_reference_agent-&gt;import_references_tool</title>
+<path fill="none" stroke="#cccccc" d="M479.48,-57.24C508.47,-50.75 542.82,-43.05 573.39,-36.21"></path>
+</g>
+</g>
+</svg>
